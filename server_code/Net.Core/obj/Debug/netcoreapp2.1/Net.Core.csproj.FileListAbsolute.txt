@@ -1,0 +1,13 @@
+C:\Users\25211\Desktop\net-schema\Net.Core\bin\Debug\netcoreapp2.1\netcoreapp2.1\Net.Core.deps.json
+C:\Users\25211\Desktop\net-schema\Net.Core\bin\Debug\netcoreapp2.1\netcoreapp2.1\Net.Core.runtimeconfig.json
+C:\Users\25211\Desktop\net-schema\Net.Core\bin\Debug\netcoreapp2.1\netcoreapp2.1\Net.Core.runtimeconfig.dev.json
+C:\Users\25211\Desktop\net-schema\Net.Core\bin\Debug\netcoreapp2.1\netcoreapp2.1\Net.Core.dll
+C:\Users\25211\Desktop\net-schema\Net.Core\bin\Debug\netcoreapp2.1\netcoreapp2.1\Net.Core.pdb
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.csproj.CoreCompileInputs.cache
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.RazorAssemblyInfo.cache
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.RazorAssemblyInfo.cs
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.AssemblyInfoInputs.cache
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.AssemblyInfo.cs
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.RazorTargetAssemblyInfo.cache
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.dll
+C:\Users\25211\Desktop\net-schema\Net.Core\obj\Debug\netcoreapp2.1\Net.Core.pdb
